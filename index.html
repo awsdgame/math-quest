@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quest</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="game">
+        <h2 id="level">Level 1</h2>
+        
+        <div id="operations">
+            <button class="op-btn active" data-op="+">+</button>
+            <button class="op-btn active" data-op="-">-</button>
+            <button class="op-btn active" data-op="*">×</button>
+            <button class="op-btn" data-op="/">÷</button>
+            <button class="op-btn" data-op="^">^</button>
+        </div>
+        
+        <p id="puzzle">Loading...</p>
+        <input type="text" id="answer" placeholder="Enter your answer" autofocus />
+        <button id="submit">Submit</button>
+        <p id="feedback"></p>
+        
+        <div id="timer">
+            <div id="timer-progress"></div>
+        </div>
+        
+        <div id="stats">
+            <div class="stat-box">
+                Score: <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat-box">
+                Streak: <span class="stat-value" id="streak">0</span>
+            </div>
+            <div class="stat-box">
+                Best: <span class="stat-value" id="best-streak">0</span>
+            </div>
+        </div>
+    </div>
+
+<script src="main.js"></script>
+</body>
+</html>
